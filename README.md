@@ -56,7 +56,6 @@ Inspired by MobaXterm, Termius, WinSCP, and Apache Guacamole, MRIXTERM unifies m
 
 ```text
 mrixterm/
-├── img/                          # Application screenshots
 ├── src/                          # React + TypeScript Frontend
 │   ├── components/
 │   │   ├── TopNav.tsx            # Sidebar toggle, draggable workspace tabs, 1/2/4/8 split presets, Broadcast banner
