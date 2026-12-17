@@ -4,18 +4,6 @@
 
 Inspired by MobaXterm, Termius, WinSCP, and Apache Guacamole, MRIXTERM unifies multi-server SSH terminals, split-pane layouts, multi-host Broadcast Input, graphical SSH Port Forwarding (`-L`, `-R`, `-D` SOCKS5), a dual-pane SFTP file manager, a built-in offline Monaco remote code editor, command snippets, and agentless Linux server monitoring into a single dark-first workspace — with **zero artificial session limits**, **zero cloud account requirements**, and **zero AI integrations**.
 
----
-
-## Screenshots
-
-> Place or capture live screenshots inside the [`img/`](./img/) folder:
-> - `img/workspace-main.png` — Multi-tab & split-pane SSH terminal workspace with Broadcast Mode
-> - `img/sftp-manager.png` — Dual-pane Local ↔ Remote SFTP file manager & transfer queue
-> - `img/port-forwarding.png` — Graphical SSH Port Forwarding (`-L`, `-R`, `-D` SOCKS5) manager
-> - `img/remote-editor.png` — Built-in offline Monaco Editor editing remote files over SFTP
-
----
-
 ## Core Capabilities
 
 1. **SSH Connection Manager & PAM/Bastion Support**
